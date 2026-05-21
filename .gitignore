@@ -1,0 +1,23 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Blender auto-backups (the canonical .blend is tracked)
+*.blend1
+*.blend2
+*.blend3
+
+# Local editor / IDE settings
+.vscode/
+.idea/
+
+# Cloud-sync conflicts
+*conflicted copy*
